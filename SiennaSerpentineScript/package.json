@@ -1,0 +1,17 @@
+{
+  "name": "my-project",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vite": "^5.4.8"
+  },
+  "devDependencies": {
+    "terser": "^5.19.2",
+    "vite-plugin-compression": "^0.5.1"
+  }
+}
